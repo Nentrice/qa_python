@@ -1,9 +1,6 @@
 import pytest
 from main import BooksCollector
 
-@pytest.fixture(scope='function')
-def collector():
-    return BooksCollector()
 
 # класс TestBooksCollector объединяет набор тестов, которыми мы покрываем наше приложение BooksCollector
 # обязательно указывать префикс Test
